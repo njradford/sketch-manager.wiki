@@ -1,4 +1,9 @@
-## Example Program
+## Program Structure
+A program is required to have, at minimum, a state property with a meta property defined on it. 
+The meta property should describe the program to all interested parties.
+
+The ```systemStates``` field contains the portion of state that active  will write to. 
+
 ```javascript
 var aSpiffyProgram = function () {
   this.state = {
@@ -32,3 +37,6 @@ var aSpiffyProgram = function () {
   }
 };
 ```
+
+## Provided Fields
+Loaded programs contain a systemProcessor, which is used for loading and managing entity-systems, and an entityMapper, which handles instantiating new entities and binding parent entities to children.
