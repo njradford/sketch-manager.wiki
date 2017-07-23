@@ -9,3 +9,5 @@ var entity = this.entityMapper.createEntity([
       new RotationComponent(34)
     ], 'myEntity');
 ```
+
+Children may be bound to an entity, creating a child component and parent component on the targets, by calling ```this.entityMapper.bindToParent(scrooge, [huey, dewey, louie])```
