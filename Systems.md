@@ -1,0 +1,1 @@
+A system is a collection of lifecycle hooks, actions and event listeners, all in place to assist with a sense-making way to modify entities.
