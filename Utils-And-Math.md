@@ -11,8 +11,11 @@ var copy = cpyVec(position);
 var vecSum = addVecConst(position, -48, 24);
 var consSum = addVecVec(position, new Vector(24, -24));
 var rotVec = rotVec(position, Math.PI / 4); // In Radians
-
 ```
 
+## SMath API
+
 ```javascript
+var randomValue = rand(0, 100);
+var projection = project(randomValue, 0, 100, 0, 1);
 ```
