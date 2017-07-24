@@ -10,7 +10,7 @@ var entity = this.entityMapper.createEntity([
       new ColorComponent(Color.cyan),
       new PositionComponent(-48, 48),
       new RotationComponent(34)
-    ], 'myEntity');
+    ], 'aSimpleEntity');
 ```
 
 Children may be bound to an entity, creating a child component and parent component on the targets, by calling ```this.entityMapper.bindToParent(scrooge, [huey, dewey, louie])```
