@@ -47,3 +47,74 @@ function BackgroundSystem(ID) {
   };
 }
 ```
+
+## Manipulating State
+It is advised that you avoid manipulating the state of entity components directly within the update method of a system. Instead, try to manipulating state exclusively through the system.actions API. Doing so allows for easier debugging down the line, when you can see at a glance exactly which points in your code have permission to access which components. 
+
+The code below shows how to define and fire actions within a Movement System.
+```javascript
+'use strict';
+
+function MovementSystem(ID) {
+  this.ID = ID;
+  this.name = 'movement';
+
+  this.pre = function () {
+  
+  };
+
+  this.processEntity = function (entity, state, delta, entities) {
+    var rotMod = smx.movRot(entity);
+    var rotVec = smx.movVec(entity);
+
+    if (rotMod) {
+      this.act('rotate', entity.ID, { amt: rotMod });
+    }
+
+    if (rotVec && rotVec.len) {
+      this.act('move', entity.ID, { amt: sclVec(cpyVec(rotVec), delta) });
+    }
+  };
+
+  this.post = function () {
+
+  };
+
+  this.actions = {
+    /**
+     * @payload:
+     *   @vector amt: The amount the position of the entity will change by.
+     */
+    move : {
+      components: [ComponentType.position],
+      method: function ( components, payload ) {
+        var pos = components[ComponentType.position];
+        if (pos) {
+          addVecVec(pos.position, payload.amt);
+        }
+      }
+    },
+
+    /**
+     * @payload:
+     *   @float amt: The amount the rotation of the entity will change by in degrees.
+     */
+    rotate : {
+      components: [ComponentType.rotation],
+      method: function ( components, payload ) {
+        var rot = components[ComponentType.rotation];
+        if (rot) {
+          rot.rotation += payload.amt;
+        }
+      }
+    }
+  };
+}
+```
+
+## Actions
+An Action declared on a ```system.actions``` field, is comprised of a `components` & `method` field.
+
+The components field is a filter of component types that will be used to provide a subset of the target entity's component list to the action. Doing this allows you to see at a glance a contract as to which aspects of a state may be manipulated within an action. 
+
+Pulling reusable behavior out into actions creates an organic API of the common functions used in each system. These actions can in-turn be mapped to eventListeners and respond to events fired across the application, including input, gameplay and collision events.
