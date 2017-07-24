@@ -12,8 +12,7 @@ sm.loadProgram(new aSpiffyProgram());
 Programs are user-defined objects whose various methods are called during SM's render lifecycle.
 
 ## [The ECS System](https://github.com/AldousP/canvas-sketches/wiki/Entity-Component-System)
-This wiki assumes a general understanding of the [ECS Pattern](https://en.wikipedia.org/wiki/Entity%E2%80%93component%E2%80%93system) for the purpose of describing
-the various APIS exposed to user-defined programs.
+This wiki assumes a general understanding of the [ECS Pattern](https://en.wikipedia.org/wiki/Entity%E2%80%93component%E2%80%93system) for describing APIs exposed to user-defined programs.
 
 
 
