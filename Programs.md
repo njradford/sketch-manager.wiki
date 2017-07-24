@@ -39,4 +39,13 @@ var aSpiffyProgram = function () {
 ```
 
 ## Provided Fields
-Loaded programs contain a systemProcessor, which is used for loading and managing entity-systems, and an entityMapper, which handles instantiating new entities and binding parent entities to children. For more on these concepts please refer to [the related article](https://github.com/AldousP/canvas-sketches/wiki/Systems): via systemProcessor.
+Loaded programs contain a systemProcessor, which is used for loading and managing entity-systems, and an entityMapper, which handles instantiating new entities and binding parent entities to children, via systemProcessor.  
+
+For more on these concepts please refer to [the related article](https://github.com/AldousP/canvas-sketches/wiki/Entity-Component-System): 
+
+## The Update Method
+The Update method is called continuously by the root sm render loop, here code may render polygons and invoke various other sm APIs directly, while keeping track of entities manually. Here is where you would also update the system processor by calling 
+```javascript
+this.systemProcessor.processEntities(this.state, delta); 
+```
+
