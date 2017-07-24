@@ -1,6 +1,7 @@
 [Overview](https://github.com/AldousP/canvas-sketches/wiki)   
 [SM](https://github.com/AldousP/canvas-sketches/wiki/SM)     
 [Programs](https://github.com/AldousP/canvas-sketches/wiki/Programs)    
+[Utils & Math](https://github.com/AldousP/canvas-sketches/wiki/Utils-And-Math)   
 [ECS](https://github.com/AldousP/canvas-sketches/wiki/Entity-Component-System)
 * [Entities](https://github.com/AldousP/canvas-sketches/wiki/Entities)    
 * [Components](https://github.com/AldousP/canvas-sketches/wiki/Components)  
