@@ -39,4 +39,4 @@ var aSpiffyProgram = function () {
 ```
 
 ## Provided Fields
-Loaded programs contain a systemProcessor, which is used for loading and managing entity-systems, and an entityMapper, which handles instantiating new entities and binding parent entities to children.
+Loaded programs contain a systemProcessor, which is used for loading and managing entity-systems, and an entityMapper, which handles instantiating new entities and binding parent entities to children. For more on these concepts please refer to [the related article](https://github.com/AldousP/canvas-sketches/wiki/Systems): via systemProcessor.
