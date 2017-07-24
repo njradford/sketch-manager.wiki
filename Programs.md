@@ -2,7 +2,9 @@
 A program is required to have, at minimum, a state property with a meta property defined on it. 
 The meta property should describe the program to all interested parties.
 
-The ```systemStates``` field contains the portion of state that active  will write to. 
+The ```systemStates``` field contains the portion of state that the activeProgram will write to. 
+
+For long-term serialization concerns, SM is designed around no entities or components having instance methods. All functionality should be pulled up into system-actions and never write functions or other non-serializable data to the program state.
 
 ```javascript
 var aSpiffyProgram = function () {
