@@ -49,7 +49,7 @@ function BackgroundSystem(ID) {
 ```
 
 ## Manipulating State
-It is advised that you avoid manipulating the state of entity components directly within the update method of a system. Instead, try to manipulating state exclusively through the system.actions API. Doing so allows for easier debugging down the line, when you can see at a glance exactly which points in your code have permission to access which components. 
+It is advised that you avoid manipulating the state of entity components directly within the update method of a system. Instead, try to limit yourself to manipulating state exclusively through the system.actions API. Doing so allows for easier debugging down the line, when you can see at a glance exactly which points in your code have permission to access which components. 
 
 The code below shows how to define and fire actions within a Movement System.
 ```javascript
