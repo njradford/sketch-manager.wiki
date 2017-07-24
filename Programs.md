@@ -49,3 +49,12 @@ The Update method is called continuously by the root sm render loop, here code m
 this.systemProcessor.processEntities(this.state, delta); 
 ```
 
+## The onResize Method
+When the user's viewport shifts past the user-defined mobile breakpoint on the sm.conf object, sm will fire the onResize method on itself (triggering a 1:1 aspect ratio shift.) and on the active program. When called, whether the device is in mobile view will be passed via the only parameter for the method.
+
+```javascript
+this.onResize = function (isMobile) {
+  this.resizeRootElementAccordingly();
+};
+```
+
