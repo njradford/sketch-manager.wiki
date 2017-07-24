@@ -1,4 +1,4 @@
-To avoid storing any methods on the components stored within entities, vector operations are pulled up into global methods created by `vector.js` (Long term these will likely be moved into SMath). 
+To avoid storing any methods on the components within entities, vector operations are pulled up into global methods created by `vector.js` (Long term these will likely be moved into SMath). 
 
 Additionally `geometry.js` provides geometry constants for degRad conversions, polygons, polygon generation and alignment.
 
