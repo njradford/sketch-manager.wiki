@@ -1,5 +1,8 @@
 Entities are simple data structures that are created using ```this.entityHandler.createEntity();``` from within
-a program.
+a program. Entities that are handled by the entityMapper are assigned a unique id, found at anEntity.ID, which can be used to access it directly from the entitylist with 
+```javascript
+this.entityMapper.entities[entityIndex];
+```
 
 ```javascript
 // An Example Entity 
