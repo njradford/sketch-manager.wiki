@@ -1,0 +1,1 @@
+Components are containers for various aspects of state for an Entity. They may be as complicated as providing state data for an item in a physics sim. Or as simple as a name field, used purely for tagging an entity.
